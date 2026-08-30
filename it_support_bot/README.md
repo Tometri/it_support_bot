@@ -20,7 +20,7 @@ This project demonstrates a small IT support chatbot built from a curated knowle
 ## Run the CLI
 
 ```bash
-cd C:\Users\lsmus\it_support_bot
+cd C:\Users\user\it_support_bot
 python support_bot.py
 ```
 
@@ -33,7 +33,7 @@ Example questions:
 ## Run the web UI
 
 ```bash
-cd C:\Users\lsmus\it_support_bot
+cd C:\Users\user\it_support_bot
 python web_app.py
 ```
 
